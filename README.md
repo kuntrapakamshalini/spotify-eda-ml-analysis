@@ -172,8 +172,8 @@ Development & Deployment
 - Streamlit Community Cloud
 
 
-
 Project Structure
+
 spotify-eda-ml-analysis/
 │
 ├── dashboard/
